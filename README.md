@@ -1,6 +1,6 @@
 # Creative Rose
 
-A 3D animated rose built entirely out of the name **"Rohini"** in 117 languages and scripts. There is no flower mesh—every petal, sepal, leaf, the stem, and the centre spiral are rendered from instanced text.
+A 3D animated rose built entirely out of the name **"🤫"** in 117 languages and scripts. There is no flower mesh—every petal, sepal, leaf, the stem, and the centre spiral are rendered from instanced text.
 
 ## Run
 
