@@ -1,0 +1,593 @@
+[
+ {
+  "lang": "English",
+  "text": "Rohini",
+  "font": "latin"
+ },
+ {
+  "lang": "Hindi",
+  "text": "रोहिणी",
+  "font": "devanagari"
+ },
+ {
+  "lang": "Bengali",
+  "text": "রোহিণী",
+  "font": "bengali"
+ },
+ {
+  "lang": "French",
+  "text": "Rohini",
+  "font": "latin"
+ },
+ {
+  "lang": "Spanish",
+  "text": "Rohini",
+  "font": "latin"
+ },
+ {
+  "lang": "Portuguese",
+  "text": "Rohini",
+  "font": "latin"
+ },
+ {
+  "lang": "Italian",
+  "text": "Rohini",
+  "font": "latin"
+ },
+ {
+  "lang": "German",
+  "text": "Rohini",
+  "font": "latin"
+ },
+ {
+  "lang": "Japanese",
+  "text": "ロヒニ",
+  "font": "jp"
+ },
+ {
+  "lang": "Korean",
+  "text": "로히니",
+  "font": "kr"
+ },
+ {
+  "lang": "Chinese (Simplified)",
+  "text": "罗希尼",
+  "font": "sc"
+ },
+ {
+  "lang": "Arabic",
+  "text": "روهيني",
+  "font": "arabic",
+  "rtl": true
+ },
+ {
+  "lang": "Russian",
+  "text": "Рохини",
+  "font": "latin"
+ },
+ {
+  "lang": "Turkish",
+  "text": "Rohini",
+  "font": "latin"
+ },
+ {
+  "lang": "Thai",
+  "text": "โรฮินี",
+  "font": "thai"
+ },
+ {
+  "lang": "Greek",
+  "text": "Ροχίνι",
+  "font": "greek"
+ },
+ {
+  "lang": "Dutch",
+  "text": "Rohini",
+  "font": "latin"
+ },
+ {
+  "lang": "Indonesian",
+  "text": "Rohini",
+  "font": "latin"
+ },
+ {
+  "lang": "Chinese (Traditional)",
+  "text": "羅希尼",
+  "font": "tc"
+ },
+ {
+  "lang": "Marathi",
+  "text": "रोहिणी",
+  "font": "devanagari"
+ },
+ {
+  "lang": "Nepali",
+  "text": "रोहिणी",
+  "font": "devanagari"
+ },
+ {
+  "lang": "Tamil",
+  "text": "ரோஹிணி",
+  "font": "tamil"
+ },
+ {
+  "lang": "Telugu",
+  "text": "రోహిణి",
+  "font": "telugu"
+ },
+ {
+  "lang": "Gujarati",
+  "text": "રોહિણી",
+  "font": "gujarati"
+ },
+ {
+  "lang": "Kannada",
+  "text": "ರೋಹಿಣಿ",
+  "font": "kannada"
+ },
+ {
+  "lang": "Malayalam",
+  "text": "രോഹിണി",
+  "font": "malayalam"
+ },
+ {
+  "lang": "Punjabi",
+  "text": "ਰੋਹਿਣੀ",
+  "font": "gurmukhi"
+ },
+ {
+  "lang": "Odia",
+  "text": "ରୋହିଣୀ",
+  "font": "oriya"
+ },
+ {
+  "lang": "Urdu",
+  "text": "روہنی",
+  "font": "urdu",
+  "rtl": true
+ },
+ {
+  "lang": "Persian",
+  "text": "روهینی",
+  "font": "arabic",
+  "rtl": true
+ },
+ {
+  "lang": "Hebrew",
+  "text": "רוהיני",
+  "font": "hebrew",
+  "rtl": true
+ },
+ {
+  "lang": "Sinhala",
+  "text": "රෝහිණී",
+  "font": "sinhala"
+ },
+ {
+  "lang": "Khmer",
+  "text": "រោហិណី",
+  "font": "khmer"
+ },
+ {
+  "lang": "Armenian",
+  "text": "Ռոհինի",
+  "font": "armenian"
+ },
+ {
+  "lang": "Georgian",
+  "text": "როჰინი",
+  "font": "georgian"
+ },
+ {
+  "lang": "Amharic",
+  "text": "ሮሂኒ",
+  "font": "ethiopic"
+ },
+ {
+  "lang": "Ukrainian",
+  "text": "Рохіні",
+  "font": "latin"
+ },
+ {
+  "lang": "Kazakh",
+  "text": "Рохини",
+  "font": "latin"
+ },
+ {
+  "lang": "Mongolian",
+  "text": "Рохини",
+  "font": "latin"
+ },
+ {
+  "lang": "Vietnamese",
+  "text": "Rohini",
+  "font": "latin"
+ },
+ {
+  "lang": "Filipino",
+  "text": "Rohini",
+  "font": "latin"
+ },
+ {
+  "lang": "Malay",
+  "text": "Rohini",
+  "font": "latin"
+ },
+ {
+  "lang": "Swahili",
+  "text": "Rohini",
+  "font": "latin"
+ },
+ {
+  "lang": "Zulu",
+  "text": "Rohini",
+  "font": "latin"
+ },
+ {
+  "lang": "Polish",
+  "text": "Rohini",
+  "font": "latin"
+ },
+ {
+  "lang": "Czech",
+  "text": "Rohini",
+  "font": "latin"
+ },
+ {
+  "lang": "Hungarian",
+  "text": "Rohini",
+  "font": "latin"
+ },
+ {
+  "lang": "Romanian",
+  "text": "Rohini",
+  "font": "latin"
+ },
+ {
+  "lang": "Swedish",
+  "text": "Rohini",
+  "font": "latin"
+ },
+ {
+  "lang": "Norwegian",
+  "text": "Rohini",
+  "font": "latin"
+ },
+ {
+  "lang": "Danish",
+  "text": "Rohini",
+  "font": "latin"
+ },
+ {
+  "lang": "Finnish",
+  "text": "Rohini",
+  "font": "latin"
+ },
+ {
+  "lang": "Icelandic",
+  "text": "Rohini",
+  "font": "latin"
+ },
+ {
+  "lang": "Irish",
+  "text": "Rohini",
+  "font": "latin"
+ },
+ {
+  "lang": "Welsh",
+  "text": "Rohini",
+  "font": "latin"
+ },
+ {
+  "lang": "Catalan",
+  "text": "Rohini",
+  "font": "latin"
+ },
+ {
+  "lang": "Hawaiian",
+  "text": "Rohini",
+  "font": "latin"
+ },
+ {
+  "lang": "Māori",
+  "text": "Rohini",
+  "font": "latin"
+ },
+ {
+  "lang": "Esperanto",
+  "text": "Rohini",
+  "font": "latin"
+ },
+ {
+  "lang": "Sanskrit",
+  "text": "रोहिणी",
+  "font": "devanagari"
+ },
+ {
+  "lang": "Assamese",
+  "text": "ৰোহিণী",
+  "font": "bengali"
+ },
+ {
+  "lang": "Korean (formal)",
+  "text": "로히니",
+  "font": "kr"
+ },
+ {
+  "lang": "Lao",
+  "text": "ໂຣຮິນີ",
+  "font": "lao"
+ },
+ {
+  "lang": "Burmese",
+  "text": "ရိုဟိနီ",
+  "font": "myanmar"
+ },
+ {
+  "lang": "Pashto",
+  "text": "روهیني",
+  "font": "arabic",
+  "rtl": true
+ },
+ {
+  "lang": "Yiddish",
+  "text": "ראָהיני",
+  "font": "hebrew",
+  "rtl": true
+ },
+ {
+  "lang": "Afrikaans",
+  "text": "Rohini",
+  "font": "latin"
+ },
+ {
+  "lang": "Albanian",
+  "text": "Rohini",
+  "font": "latin"
+ },
+ {
+  "lang": "Basque",
+  "text": "Rohini",
+  "font": "latin"
+ },
+ {
+  "lang": "Belarusian",
+  "text": "Рохіні",
+  "font": "latin"
+ },
+ {
+  "lang": "Bulgarian",
+  "text": "Рохини",
+  "font": "latin"
+ },
+ {
+  "lang": "Croatian",
+  "text": "Rohini",
+  "font": "latin"
+ },
+ {
+  "lang": "Serbian",
+  "text": "Рохини",
+  "font": "latin"
+ },
+ {
+  "lang": "Macedonian",
+  "text": "Рохини",
+  "font": "latin"
+ },
+ {
+  "lang": "Slovak",
+  "text": "Rohini",
+  "font": "latin"
+ },
+ {
+  "lang": "Slovenian",
+  "text": "Rohini",
+  "font": "latin"
+ },
+ {
+  "lang": "Estonian",
+  "text": "Rohini",
+  "font": "latin"
+ },
+ {
+  "lang": "Latvian",
+  "text": "Rohini",
+  "font": "latin"
+ },
+ {
+  "lang": "Lithuanian",
+  "text": "Rohini",
+  "font": "latin"
+ },
+ {
+  "lang": "Galician",
+  "text": "Rohini",
+  "font": "latin"
+ },
+ {
+  "lang": "Luxembourgish",
+  "text": "Rohini",
+  "font": "latin"
+ },
+ {
+  "lang": "Maltese",
+  "text": "Rohini",
+  "font": "latin"
+ },
+ {
+  "lang": "Scottish Gaelic",
+  "text": "Rohini",
+  "font": "latin"
+ },
+ {
+  "lang": "Faroese",
+  "text": "Rohini",
+  "font": "latin"
+ },
+ {
+  "lang": "Breton",
+  "text": "Rohini",
+  "font": "latin"
+ },
+ {
+  "lang": "Occitan",
+  "text": "Rohini",
+  "font": "latin"
+ },
+ {
+  "lang": "Corsican",
+  "text": "Rohini",
+  "font": "latin"
+ },
+ {
+  "lang": "West Frisian",
+  "text": "Rohini",
+  "font": "latin"
+ },
+ {
+  "lang": "Yoruba",
+  "text": "Rohini",
+  "font": "latin"
+ },
+ {
+  "lang": "Igbo",
+  "text": "Rohini",
+  "font": "latin"
+ },
+ {
+  "lang": "Hausa",
+  "text": "Rohini",
+  "font": "latin"
+ },
+ {
+  "lang": "Somali",
+  "text": "Rohini",
+  "font": "latin"
+ },
+ {
+  "lang": "Xhosa",
+  "text": "Rohini",
+  "font": "latin"
+ },
+ {
+  "lang": "Malagasy",
+  "text": "Rohini",
+  "font": "latin"
+ },
+ {
+  "lang": "Kinyarwanda",
+  "text": "Rohini",
+  "font": "latin"
+ },
+ {
+  "lang": "Tswana",
+  "text": "Rohini",
+  "font": "latin"
+ },
+ {
+  "lang": "Shona",
+  "text": "Rohini",
+  "font": "latin"
+ },
+ {
+  "lang": "Chichewa",
+  "text": "Rohini",
+  "font": "latin"
+ },
+ {
+  "lang": "Lingala",
+  "text": "Rohini",
+  "font": "latin"
+ },
+ {
+  "lang": "Wolof",
+  "text": "Rohini",
+  "font": "latin"
+ },
+ {
+  "lang": "Oromo",
+  "text": "Rohini",
+  "font": "latin"
+ },
+ {
+  "lang": "Azerbaijani",
+  "text": "Rohini",
+  "font": "latin"
+ },
+ {
+  "lang": "Uzbek",
+  "text": "Rohini",
+  "font": "latin"
+ },
+ {
+  "lang": "Turkmen",
+  "text": "Rohini",
+  "font": "latin"
+ },
+ {
+  "lang": "Kyrgyz",
+  "text": "Рохини",
+  "font": "latin"
+ },
+ {
+  "lang": "Tatar",
+  "text": "Рохини",
+  "font": "latin"
+ },
+ {
+  "lang": "Tajik",
+  "text": "Роҳини",
+  "font": "latin"
+ },
+ {
+  "lang": "Kurdish (Kurmanji)",
+  "text": "Rohini",
+  "font": "latin"
+ },
+ {
+  "lang": "Javanese",
+  "text": "Rohini",
+  "font": "latin"
+ },
+ {
+  "lang": "Sundanese",
+  "text": "Rohini",
+  "font": "latin"
+ },
+ {
+  "lang": "Cebuano",
+  "text": "Rohini",
+  "font": "latin"
+ },
+ {
+  "lang": "Samoan",
+  "text": "Rohini",
+  "font": "latin"
+ },
+ {
+  "lang": "Tongan",
+  "text": "Rohini",
+  "font": "latin"
+ },
+ {
+  "lang": "Fijian",
+  "text": "Rohini",
+  "font": "latin"
+ },
+ {
+  "lang": "Haitian Creole",
+  "text": "Rohini",
+  "font": "latin"
+ },
+ {
+  "lang": "Quechua",
+  "text": "Rohini",
+  "font": "latin"
+ },
+ {
+  "lang": "Guarani",
+  "text": "Rohini",
+  "font": "latin"
+ }
+]
